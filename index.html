@@ -1,0 +1,36 @@
+import React from "react";
+import { motion } from "framer-motion";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Wheat, HeartHandshake, Sprout, Globe2, TrendingDown, Utensils, CloudSun, DollarSign, ShieldAlert } from "lucide-react";
+import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, LineChart, Line, PieChart, Pie, Cell, Legend } from "recharts";
+
+const hungerTrend = [
+  { year: "2022", percent: 8.7 },
+  { year: "2023", percent: 8.5 },
+  { year: "2024", percent: 8.2 },
+];
+
+const foodAccess = [
+  { name: "People facing hunger", value: 673 },
+  { name: "People food insecure", value: 2300 },
+];
+
+const causes = [
+  { cause: "Conflict", impact: 38 },
+  { cause: "Climate extremes", impact: 27 },
+  { cause: "High food prices", impact: 22 },
+  { cause: "Poverty", impact: 13 },
+];
+
+const actions = [
+  {
+    icon: <Utensils className="h-7 w-7" />,
+    title: "Reduce food waste",
+    text: "Plan meals, save leftovers, and donate extra unopened food when possible."
+  },
+  {
+    icon: <Sprout className="h-7 w-7" />,
+    title: "Support sustainable farming",
+    text: "Choose local foods, school gardens, and farming methods that protect soil and water."
+  },
